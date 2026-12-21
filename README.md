@@ -58,3 +58,13 @@ build.bat C:\path\to\AuroraOS      (Windows; devkitARM\bin on PATH)
 ## Licence
 
 Borealis is by **ThatGirlLeyley** ([@blankedblaze-a11y](https://github.com/blankedblaze-a11y)) and released under the **GNU General Public License v3.0** (GPL-3.0). See [LICENSE](LICENSE). Patches change AuroraOS, which is GPL-3.0 by TeamAuroraOS. If you share Borealis or a changed version, credit ThatGirlLeyley and keep the GPL-3.0 licence.
+
+## ⭐ Star History
+
+<a href="https://www.star-history.com/?repos=ThatGirlLeyley%2FBorealis&type=date&legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ThatGirlLeyley/Borealis&type=date&theme=dark&legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ThatGirlLeyley/Borealis&type=date&legend=top-left" />
+    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ThatGirlLeyley/Borealis&type=date&legend=top-left" />
+  </picture>
+</a>
