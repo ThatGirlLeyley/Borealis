@@ -35,7 +35,7 @@ A plugin must also be a real Aurora Menu plugin (AMNU, ABI 1). If anything doesn
 - If a patched Aurora ever won't start: hold **START** while the console turns on for your boot launcher (or **A** with Aurora's Autoboot on), then copy
 `official.bin` back to the card's root as `AURORAOS.BIN`.
 
-Needs AuroraOS Beta 8 and 2.4 GHz Wi-Fi.
+Needs AuroraOS Beta 9 and 2.4 GHz Wi-Fi.
 
 ## The catalogue (for the developer)
 
